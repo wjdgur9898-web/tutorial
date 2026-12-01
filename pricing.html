@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>수강료 · FAQ | SpeakUp English</title>
+  <meta name="description" content="SpeakUp 요금제 비교, 할인 혜택, 결제·환불 안내와 자주 묻는 질문." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body data-page="pricing">
+  <div id="site-header"></div>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb"><a href="index.html">홈</a> › <span>수강료 · FAQ</span></nav>
+        <h1>수강료 · FAQ</h1>
+        <p>지금 신청하면 얼리버드 30% 할인이 적용됩니다.</p>
+      </div>
+    </section>
+
+    <!-- 요금제 카드 -->
+    <section class="section">
+      <div class="container">
+        <h2 class="section__title reveal">요금제 선택</h2>
+        <p class="section__subtitle reveal">모든 요금제는 1주 무료 체험 후 결제할 수 있어요</p>
+        <div class="pricing" id="plans"></div>
+      </div>
+    </section>
+
+    <!-- 비교표 -->
+    <section class="section section--gray">
+      <div class="container">
+        <h2 class="section__title reveal">요금제 한눈에 비교</h2>
+        <p class="section__subtitle reveal">어떤 혜택이 포함되는지 자세히 확인하세요</p>
+        <div class="table-wrap reveal">
+          <table class="compare" id="compareTable"></table>
+        </div>
+      </div>
+    </section>
+
+    <!-- 할인 혜택 -->
+    <section class="section">
+      <div class="container">
+        <h2 class="section__title reveal">할인 혜택</h2>
+        <p class="section__subtitle reveal">조건에 맞으면 중복 적용도 가능해요 (최대 40%)</p>
+        <div class="discounts">
+          <article class="discount reveal">
+            <span class="discount__rate">30%</span>
+            <h3>얼리버드 할인</h3>
+            <p>2026 겨울 특강 오픈 기념, 12월 31일까지 신청 시 자동 적용</p>
+          </article>
+          <article class="discount reveal">
+            <span class="discount__rate">20%</span>
+            <h3>재수강 할인</h3>
+            <p>이전 과정을 수료한 분이 다음 레벨을 신청하면 추가 할인</p>
+          </article>
+          <article class="discount reveal">
+            <span class="discount__rate">10%</span>
+            <h3>친구 추천 할인</h3>
+            <p>추천 코드로 가입한 친구와 나, 두 사람 모두에게 적용</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 결제 & 환불 -->
+    <section class="section section--gray">
+      <div class="container">
+        <h2 class="section__title reveal">결제 & 환불 안내</h2>
+        <div class="info-grid">
+          <div class="info-card reveal">
+            <h3>💳 결제 방법</h3>
+            <ul>
+              <li>신용카드 · 체크카드</li>
+              <li>계좌이체 (무통장 입금)</li>
+              <li>카카오페이 · 네이버페이 · 토스페이</li>
+              <li>5만 원 이상 결제 시 최대 6개월 무이자 할부</li>
+            </ul>
+          </div>
+          <div class="info-card reveal">
+            <h3>↩️ 환불 규정</h3>
+            <table class="refund">
+              <tr><th>수강 시작 7일 이내 · 진도율 10% 미만</th><td>전액 환불</td></tr>
+              <tr><th>수강 기간 1/3 경과 전</th><td>수강료의 2/3 환불</td></tr>
+              <tr><th>수강 기간 1/2 경과 전</th><td>수강료의 1/2 환불</td></tr>
+              <tr><th>수강 기간 1/2 경과 후</th><td>환불 불가</td></tr>
+            </table>
+            <p class="muted small">※ 프리미엄 요금제의 화상 코칭을 이용한 경우 해당 금액을 제외하고 환불됩니다.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 기업 문의 -->
+    <section class="section">
+      <div class="container">
+        <div class="corp reveal">
+          <div>
+            <p class="label">FOR BUSINESS</p>
+            <h2>단체 · 기업 수강을 찾으시나요?</h2>
+            <p>5인 이상 단체 수강 시 별도 할인, 임직원 학습 리포트, 맞춤 커리큘럼을 제공합니다.</p>
+            <ul class="corp__list">
+              <li>✔ 인원별 단체 할인</li>
+              <li>✔ 월간 학습 현황 리포트</li>
+              <li>✔ 직무 맞춤 표현 커리큘럼</li>
+            </ul>
+          </div>
+          <a href="mailto:business@speakup.example" class="btn">기업 수강 문의하기</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section section--gray" id="faq">
+      <div class="container container--narrow">
+        <h2 class="section__title reveal">자주 묻는 질문</h2>
+        <p class="section__subtitle reveal">찾는 내용이 없다면 hello@speakup.example 으로 문의해 주세요</p>
+        <div class="faq-tools reveal">
+          <input type="search" id="faqSearch" placeholder="🔍 궁금한 내용을 검색해 보세요 (예: 환불, 모바일)" />
+          <div class="chips" id="faqCats"></div>
+        </div>
+        <div class="accordion" id="faqList"></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/layout.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

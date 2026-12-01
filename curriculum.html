@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>커리큘럼 | SpeakUp English</title>
+  <meta name="description" content="초급·중급·고급 12주 과정의 주차별 커리큘럼과 나에게 맞는 레벨 진단." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body data-page="curriculum">
+  <div id="site-header"></div>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb"><a href="index.html">홈</a> › <span>커리큘럼</span></nav>
+        <h1>커리큘럼</h1>
+        <p>레벨별 12주 과정, 매주 무엇을 배우는지 한눈에 확인하세요.</p>
+      </div>
+    </section>
+
+    <!-- 레벨 진단 -->
+    <section class="section">
+      <div class="container container--narrow">
+        <h2 class="section__title reveal">나에게 맞는 레벨 찾기</h2>
+        <p class="section__subtitle reveal">지금 할 수 있는 것에 모두 체크해 보세요 (1분 소요)</p>
+        <form class="quiz reveal" id="quizForm">
+          <div class="quiz__list" id="quizList"></div>
+          <div class="quiz__actions">
+            <button type="reset" class="btn btn--outline">다시 하기</button>
+            <button type="submit" class="btn">결과 보기</button>
+          </div>
+          <div class="quiz__result" id="quizResult" aria-live="polite"></div>
+        </form>
+      </div>
+    </section>
+
+    <!-- 레벨별 커리큘럼 -->
+    <section class="section section--gray" id="levels">
+      <div class="container">
+        <h2 class="section__title reveal">레벨별 상세 과정</h2>
+        <p class="section__subtitle reveal">주차를 누르면 강의 목록을 볼 수 있어요</p>
+        <div class="tabs" id="levelTabs" role="tablist"></div>
+        <div id="levelPanels"></div>
+      </div>
+    </section>
+
+    <!-- 하루 20분 구성 -->
+    <section class="section">
+      <div class="container container--narrow">
+        <h2 class="section__title reveal">하루 20분, 이렇게 구성돼요</h2>
+        <p class="section__subtitle reveal">모든 레벨이 같은 루틴으로 진행됩니다</p>
+        <div class="routine reveal">
+          <div class="routine__bar">
+            <div class="routine__seg routine__seg--1" style="flex:5">5분</div>
+            <div class="routine__seg routine__seg--2" style="flex:10">10분</div>
+            <div class="routine__seg routine__seg--3" style="flex:5">5분</div>
+          </div>
+          <div class="routine__legend">
+            <div><i class="dot dot--1"></i><b>표현 익히기</b><p>상황 영상과 함께 오늘의 핵심 표현 5~7개를 배워요.</p></div>
+            <div><i class="dot dot--2"></i><b>쉐도잉 훈련</b><p>원어민 음성을 구간 반복하며 발음·억양·속도를 따라 해요.</p></div>
+            <div><i class="dot dot--3"></i><b>말하기 녹음</b><p>오늘 표현으로 나만의 문장을 만들어 녹음하고 제출해요.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/layout.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

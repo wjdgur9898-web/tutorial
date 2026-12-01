@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>수강 후기 | SpeakUp English</title>
+  <meta name="description" content="SpeakUp 수강생들의 평점, 수강 전후 변화 사례, 레벨·목적별 후기." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body data-page="reviews">
+  <div id="site-header"></div>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb"><a href="index.html">홈</a> › <span>수강 후기</span></nav>
+        <h1>수강 후기</h1>
+        <p>먼저 경험한 수강생들의 솔직한 이야기</p>
+      </div>
+    </section>
+
+    <!-- 평점 요약 -->
+    <section class="section">
+      <div class="container container--narrow">
+        <div class="rating reveal" id="ratingSummary"></div>
+      </div>
+    </section>
+
+    <!-- 수강 전후 사례 -->
+    <section class="section section--gray">
+      <div class="container">
+        <h2 class="section__title reveal">12주 후, 이렇게 달라졌어요</h2>
+        <p class="section__subtitle reveal">수강 전 고민과 수강 후 변화를 직접 들어봤습니다</p>
+        <div class="stories" id="stories"></div>
+      </div>
+    </section>
+
+    <!-- 후기 목록 -->
+    <section class="section">
+      <div class="container">
+        <h2 class="section__title reveal">전체 후기 <span class="count" id="reviewCount"></span></h2>
+        <p class="section__subtitle reveal">레벨과 수강 목적으로 골라 보세요</p>
+
+        <div class="filters reveal">
+          <div class="filters__row">
+            <span class="filters__label">레벨</span>
+            <div class="chips" data-filter="level">
+              <button class="chip active" data-value="전체">전체</button>
+              <button class="chip" data-value="초급">초급</button>
+              <button class="chip" data-value="중급">중급</button>
+              <button class="chip" data-value="고급">고급</button>
+            </div>
+          </div>
+          <div class="filters__row">
+            <span class="filters__label">목적</span>
+            <div class="chips" data-filter="goal">
+              <button class="chip active" data-value="전체">전체</button>
+              <button class="chip" data-value="업무">업무</button>
+              <button class="chip" data-value="여행">여행</button>
+              <button class="chip" data-value="취업">취업</button>
+              <button class="chip" data-value="자기계발">자기계발</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="review-grid" id="reviewGrid"></div>
+        <div class="center-link">
+          <button class="btn btn--outline" id="moreReviews">후기 더 보기</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/layout.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

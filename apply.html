@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>무료 체험 신청 | SpeakUp English</title>
+  <meta name="description" content="결제 정보 없이 SpeakUp 영어 회화 강의 1주 무료 체험을 신청하세요." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body data-page="apply">
+  <div id="site-header"></div>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb"><a href="index.html">홈</a> › <span>무료 체험 신청</span></nav>
+        <h1>1주 무료 체험 신청</h1>
+        <p>결제 정보 없이, 이름과 이메일만으로 바로 시작하세요.</p>
+      </div>
+    </section>
+
+    <!-- 진행 순서 -->
+    <section class="section section--tight">
+      <div class="container">
+        <ol class="flow reveal">
+          <li class="flow__item flow__item--current"><span>1</span><b>체험 신청</b><small>지금 이 페이지</small></li>
+          <li class="flow__item"><span>2</span><b>레벨 테스트</b><small>메일로 5분 테스트 안내</small></li>
+          <li class="flow__item"><span>3</span><b>1주 무료 수강</b><small>전체 기능 그대로 체험</small></li>
+          <li class="flow__item"><span>4</span><b>결제 & 정식 수강</b><small>원할 때만, 자동 결제 없음</small></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 신청 폼 + 요약 -->
+    <section class="section section--gray">
+      <div class="container apply-layout">
+        <form class="form reveal" id="applyForm" novalidate>
+          <h2 class="form__title">신청 정보</h2>
+
+          <div class="form__grid">
+            <div class="form__row">
+              <label for="name">이름 <em>*</em></label>
+              <input type="text" id="name" placeholder="홍길동" autocomplete="name" />
+              <small class="error"></small>
+            </div>
+            <div class="form__row">
+              <label for="email">이메일 <em>*</em></label>
+              <input type="email" id="email" placeholder="example@email.com" autocomplete="email" />
+              <small class="error"></small>
+            </div>
+            <div class="form__row">
+              <label for="level">희망 레벨 <em>*</em></label>
+              <select id="level">
+                <option value="">선택해 주세요</option>
+                <option>초급</option>
+                <option>중급</option>
+                <option>고급</option>
+                <option>잘 모르겠어요 (레벨 테스트)</option>
+              </select>
+              <small class="error"></small>
+            </div>
+            <div class="form__row">
+              <label for="plan">관심 요금제</label>
+              <select id="plan"></select>
+              <small class="error"></small>
+            </div>
+          </div>
+
+          <div class="form__row">
+            <label for="goal">학습 목표</label>
+            <select id="goal">
+              <option>업무 · 회의</option>
+              <option>여행</option>
+              <option>취업 · 면접</option>
+              <option>자기계발</option>
+              <option>기타</option>
+            </select>
+            <small class="error"></small>
+          </div>
+
+          <div class="form__row">
+            <label>학습 가능한 시간대 <em>*</em> <span class="hint">(복수 선택 가능)</span></label>
+            <div class="option-group" id="timeGroup">
+              <label class="option"><input type="checkbox" name="time" value="아침" /><span>🌅 아침 (6–9시)</span></label>
+              <label class="option"><input type="checkbox" name="time" value="점심" /><span>☀️ 점심 (12–14시)</span></label>
+              <label class="option"><input type="checkbox" name="time" value="저녁" /><span>🌆 저녁 (18–21시)</span></label>
+              <label class="option"><input type="checkbox" name="time" value="밤" /><span>🌙 밤 (21시 이후)</span></label>
+            </div>
+            <small class="error"></small>
+          </div>
+
+          <div class="form__row">
+            <label for="message">하고 싶은 말 <span class="hint">(선택)</span></label>
+            <textarea id="message" rows="3" placeholder="영어 학습 고민이나 튜터에게 바라는 점을 자유롭게 적어 주세요."></textarea>
+          </div>
+
+          <div class="form__row">
+            <label class="checkbox"><input type="checkbox" id="agree" /> 개인정보 수집 및 이용에 동의합니다. <em>*</em></label>
+            <small class="error"></small>
+          </div>
+
+          <button type="submit" class="btn btn--block">무료 체험 시작하기</button>
+        </form>
+
+        <aside class="summary reveal">
+          <h3>선택 요약</h3>
+          <dl>
+            <div><dt>요금제</dt><dd id="summaryPlan"></dd></div>
+            <div><dt>희망 레벨</dt><dd id="summaryLevel"></dd></div>
+            <div><dt>수강 구성</dt><dd id="summaryPeriod"></dd></div>
+          </dl>
+          <ul class="summary__features" id="summaryFeatures"></ul>
+          <div class="summary__price">
+            <span>체험 후 정식 수강료</span>
+            <del id="summaryOriginal"></del>
+            <strong id="summaryPrice"></strong>
+          </div>
+          <div class="summary__free">
+            <b>🎁 무료 체험 혜택</b>
+            <ul>
+              <li>1주 차 강의 전체 수강</li>
+              <li>발음 피드백 1회 체험</li>
+              <li>레벨 테스트 & 맞춤 학습 플랜</li>
+              <li>체험 후 7일간 얼리버드 가격 유지</li>
+            </ul>
+          </div>
+          <a href="pricing.html" class="summary__link">요금제 자세히 비교하기 →</a>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 신청 FAQ -->
+    <section class="section">
+      <div class="container container--narrow">
+        <h2 class="section__title reveal">신청 전에 궁금한 점</h2>
+        <p class="section__subtitle reveal">더 많은 질문은 <a href="pricing.html#faq" class="text-link">FAQ 전체 보기</a>에서 확인하세요</p>
+        <div class="accordion reveal" id="applyFaq"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 신청 완료 모달 -->
+  <div class="modal" id="modal" aria-hidden="true">
+    <div class="modal__content">
+      <div class="modal__icon">🎉</div>
+      <h3>신청이 완료되었습니다!</h3>
+      <p id="modalText"></p>
+      <button class="btn" id="modalClose">확인</button>
+    </div>
+  </div>
+
+  <div id="site-footer"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/layout.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
