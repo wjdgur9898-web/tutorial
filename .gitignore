@@ -1,0 +1,21 @@
+# 별도 저장소(tutorial-react)로 관리
+/react/
+
+# 환경 변수 (비밀 값)
+.env
+.env.*
+!.env.example
+
+# 개인 설정
+.vscode/*
+!.vscode/extensions.json
+.claude/settings.local.json
+
+# 운영체제·Office 임시 파일
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
+
+# 업무용 파일 (저장소에 올리지 않음)
+/vanilla/선주사무실_조직도.html
